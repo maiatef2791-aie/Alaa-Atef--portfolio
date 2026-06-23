@@ -497,52 +497,55 @@ footer .social-icons a:hover {
   object-fit: cover;
 }
 
-@media (max-width: 768px) {
-  .about-container {
-    flex-direction: column; /* الصورة فوق النص */
-    text-align: center;
-  }
-  .about-image img {
-    margin-bottom: 15px;
-    width: 200px;
-    height: 200px;
-  }
+@media (max-width:1023px){
+    header{
+        padding: 12px 20px;
+    }
+
+    .navigation a{
+        padding-left: 10px;
+    }
+
+    .title{
+        font-size: 1.8em;
+    }
+
+    section{
+        padding: 80px 20px;
+    }
+
+    .main-content h2{
+        font-size: 1em;
+    }
+
+    .main-content h3{
+        font-size: 1.6em;
+    }
+
+    .content{
+        flex-direction: column;
+        align-items: center;
+    }
+
 }
 
+@media (max-width:641px){
+    body{
+        font-size: 12px;
+    }
 
-  /* Services Section */
-  .services-list {
-    text-align: center;
-    margin: 0 auto;
-  }
-  .projects-container {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 جنب بعض */
-  gap: 15px;
+    .main-content h2{
+        font-size: 0.8em;
+    }
+
+    .main-content h3{
+        font-size: 1.4em;
+    }
 }
 
-
-
-@media (max-width: 768px) {
-  .projects-container {
-    grid-template-columns: repeat(2, 1fr); /* اتنين جنب بعض */
-  }
-}
-
-@media (max-width: 480px) {
-  .projects-container {
-    grid-template-columns: 1fr; /* واحدة في الموبايل الصغير */
-  }
-}
-
-  /* Contact Section */
-  .contact form {
-    width: 100%;
-    padding: 0 15px;
-  }
-  .contact input,
-  .contact textarea {
-    width: 100%;
-    margin-bottom: 12px;
-  }
+@media (max-width:300px){
+    body{
+        font-size: 10px;
+     
+    }
 }
